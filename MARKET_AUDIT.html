@@ -45,6 +45,7 @@
   .meta { margin-top: 20px; font-size: 13px; color: rgba(255,255,255,0.8); }
   .meta span { display: inline-block; margin-right: 16px; border-right: 1px solid rgba(255,255,255,0.4); padding-right: 16px; }
   .meta span:last-child { border: none; margin-right: 0; padding-right: 0; }
+  .meta a { color: #ffd9b0; }
 
   h2 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; margin: 48px 0 20px; color: var(--ink); letter-spacing: -0.01em; }
   h2 .num { display: inline-block; background: var(--saffron); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: 14px; margin-right: 10px; font-weight: 700; }
@@ -69,21 +70,29 @@
 
 <div class="wrap">
   <header class="audit-hero">
-    <span class="kicker">Market Positioning & SEO Audit</span>
+    <span class="kicker">Market Positioning &amp; SEO Audit</span>
     <h1>Resort Rio</h1>
-    <div class="sub">A riverside retreat in Arpora, North Goa — editorial repositioning, search visibility, and conversion audit for the 2026–27 season.</div>
+    <div class="sub">A large events, conference and leisure resort beside the Baga River in Arpora, North Goa — editorial repositioning, search visibility, and conversion audit.</div>
     <div class="meta">
       <span>Property: Resort Rio</span>
       <span>Location: Arpora, North Goa</span>
-      <span>Tier: Mid-to-upscale ($$–$$$)</span>
-      <span>Status: Editorial concept</span>
+      <span>Positioning: Events &amp; conference resort</span>
+      <span>Checked 26 Dec 2026</span>
+      <span>Measured 28 Dec 2026</span>
+      <span>Status: Independent design proposal</span>
+    </div>
+    <div class="meta">
+      <span>Method: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/audit-methodology.md">audit methodology</a></span>
+      <span>Raw data: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/resortrio.json">desktop JSON</a></span>
+      <span><a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/resortrio-mobile.json">phone JSON</a></span>
     </div>
   </header>
 
   <section>
     <h2><span class="num">01</span>Executive Summary</h2>
-    <p>Resort Rio is a riverside boutique resort in Arpora, North Goa — a quieter, more residential stretch of coastline compared to the crowded belts of Baga, Calangute and Candolim. The current live site functions as brochure-ware with basic accommodation and dining information, but lacks the editorial depth, booking friction reduction, and search-engine authority needed to compete with OTAs and larger Goa resorts.</p>
-    <p>This editorial concept rebuilds the digital experience as an Awwwards-caliber narrative: smooth-scroll motion (Lenis + GSAP), cinematic pinned arrivals, and a room-by-room storytelling structure — while fixing the SEO and conversion fundamentals that the brochure site misses.</p>
+    <p>Resort Rio has materially repositioned — or is emphasising — a large-scale events and conferences proposition. The official site presents 460+ rooms and villas beside the Baga River in Arpora, North Goa, Rio World at 42,000 sq ft, a 1,200-seat Rio Fiesta venue and extensive event-production capabilities (16+ years, 75+ chefs). This makes it more than a conventional leisure resort: it appears designed as a residential convention, exhibition, wedding and events destination.</p>
+    <p>The event funnel is comparatively strong, with case studies such as a 525-delegate residential convention and FIDE World Cup 2025. Leisure discovery competes with the event-led homepage. The opportunity is to keep the event narrative while separating the leisure funnel; the central risks are brand clarity across two audiences and a 14 MB homepage that works against both.</p>
+    <p>The editorial concept rebuilds the experience as an Awwwards-caliber narrative: smooth-scroll motion (Lenis + GSAP), cinematic pinned arrivals, and a room-by-room storytelling structure — while fixing the SEO and conversion fundamentals.</p>
   </section>
 
   <section>
@@ -91,50 +100,58 @@
     <table>
       <thead><tr><th>Dimension</th><th>Assessment</th></tr></thead>
       <tbody>
-        <tr><td><strong>Primary segment</strong></td><td>Leisure couples, weekenders from Mumbai/Pune/Bangalore, small family groups</td></tr>
-        <tr><td><strong>Secondary segment</strong></td><td>Destination weddings, intimate celebrations, workation travelers</td></tr>
-        <tr><td><strong>Price tier</strong></td><td>Mid-to-upscale ($$–$$$)</td></tr>
-        <tr><td><strong>Differentiator</strong></td><td>Riverside setting in Arpora — away from the party-belt noise, walkable to Saturday Night Market, river-facing rooms</td></tr>
-        <tr><td><strong>Competitive set</strong></td><td>Acron Waterfront Resort, The Avenida, beach resorts in Candolim/Baga, Airbnb villas in Arpora</td></tr>
-        <tr><td><strong>Weakness vs. comp set</strong></td><td>Weak organic visibility; no content marketing; booking engine not surfaced prominently on homepage</td></tr>
-        <tr><td><strong>Opportunity</strong></td><td>Own "quiet North Goa" / "riverside Goa" editorial narrative; capture long-tail wedding and workation intent</td></tr>
+        <tr><td><strong>Primary segment</strong></td><td>Conferences, exhibitions, residential conventions, destination weddings and large events — the official positioning ("Goa's premier destination for conferences, exhibitions &amp; events")</td></tr>
+        <tr><td><strong>Secondary segment</strong></td><td>Leisure couples, families and weekenders from Mumbai/Pune/Bangalore; mid-size corporate meetings and event planners</td></tr>
+        <tr><td><strong>Price tier</strong></td><td>Presented as a 5-star resort; rate band and occupancy were not audited</td></tr>
+        <tr><td><strong>Differentiator</strong></td><td>Integrated scale: 460+ rooms and villas, 42,000 sq ft Rio World, 1,200-seat Rio Fiesta, multiple restaurants/bars, Baga River setting in Arpora, and in-house event production with case studies (525-delegate convention, FIDE World Cup 2025)</td></tr>
+        <tr><td><strong>Competitive set</strong></td><td>DoubleTree by Hilton Hotel Goa – Arpora–Baga (Arpora–Baga); Radisson Resort Goa Baga (Baga); Hard Rock Hotel Goa (Calangute). Named for context only — no competitor website was audited and no competitor metric is claimed.</td></tr>
+        <tr><td><strong>Weakness vs. comp set</strong></td><td>14 MB homepage and 645 KB decoded page file; 89 of 108 images have an empty alt attribute; no Hotel/Resort/Event schema; no enquiry form on the rendered homepage; OTA ratings not captured</td></tr>
+        <tr><td><strong>Opportunity</strong></td><td>Separate leisure, weddings and MICE landing pages and CRM journeys; publish response times, capacity matrix and downloadable RFP pack; dated seasonal offers; turn case studies into sector sales assets</td></tr>
       </tbody>
     </table>
   </section>
 
   <section>
-    <h2><span class="num">03</span>SEO Audit</h2>
+    <h2><span class="num">03</span>Website Audit (28 December 2026)</h2>
+    <p>Home page measured once per device in Chrome with an empty cache: desktop 1440 px wide, phone 390 px wide emulating an Android phone. Lab snapshot, not field data.</p>
     <table>
-      <thead><tr><th>Element</th><th>Status</th><th>Recommendation</th></tr></thead>
+      <thead><tr><th>Element</th><th>Finding</th><th>Recommendation</th></tr></thead>
       <tbody>
-        <tr><td>Title tags</td><td>Present but generic</td><td>Unique, keyword-rich titles per page</td></tr>
-        <tr><td>Meta descriptions</td><td>Thin / missing</td><td>Compelling 150–160 char descriptions with CTA</td></tr>
-        <tr><td>H1 hierarchy</td><td>Inconsistent</td><td>One H1 per page, keyword-first</td></tr>
-        <tr><td>Image alt text</td><td>Missing or generic</td><td>Descriptive alt text with location + room context</td></tr>
-        <tr><td>URL structure</td><td>Not keyword-optimized</td><td>/rooms/river-view-room instead of /accommodation/3</td></tr>
-        <tr><td>Schema.org</td><td>None detected</td><td>Add Hotel, Room, Offer, BreadcrumbList, FAQ schema</td></tr>
-        <tr><td>Content (blog/journal)</td><td>None</td><td>Long-tail traffic capture for Arpora/North Goa queries</td></tr>
+        <tr><td>Title tag</td><td>"Resort Rio Goa | 5-Star Resort, Conferences &amp; Weddings" (54 characters)</td><td>Good length; keep aligned with the segmented journeys</td></tr>
+        <tr><td>Meta description</td><td>Present (151 characters): 5-star, Baga Beach proximity, conferences, exhibitions, destination weddings</td><td>Keep dated and consistent with current positioning</td></tr>
+        <tr><td>Canonical &amp; indexing</td><td>Canonical address set to https://resortrio.com/; indexable with large image previews; 246 links (230 internal, 16 external)</td><td>Maintain</td></tr>
+        <tr><td>Social cards</td><td>Open Graph present; Twitter card is "summary" rather than a large image card</td><td>Use a large image card for event/wedding visuals</td></tr>
+        <tr><td>H1 &amp; headings</td><td>One H1: "GOA'S PREMIER DESTINATION FOR CONFERENCES, EXHIBITIONS &amp; EVENTS"; 15 H2 and 12 H3</td><td>Give the leisure/short-break proposition its own landing page and heading</td></tr>
+        <tr><td>Structured data</td><td>Only WebSite and Organization — no Hotel/Resort, Event venue or Offer schema</td><td>Add Hotel, Event venue and Offer schema</td></tr>
+        <tr><td>Page weight &amp; speed</td><td>14,172 KB desktop / 13,715 KB phone in 119 / 117 requests. FCP 1.5 s / 0.5 s; LCP 1.8 s (a <code>P</code> text block) / 1.0 s (H1); layout shift 0.011 / 0; main-thread blocking 141 ms / 47 ms; TTFB 0.44 s / 0.06 s. Page file alone is 645 KB unpacked (64 KB compressed)</td><td>Shrink the 14 MB payload; audit the 645 KB inline markup/scripts</td></tr>
+        <tr><td>Heavy images</td><td>Six unoptimised images dominate: SCN_8293-1.jpg 1,283 KB, SCN_7651-1.jpg 1,060 KB, SCN_7177.jpg 949 KB, SCN_8085-1.jpg 904 KB, Rio_World-Conference_13.png 763 KB (loaded as styling) and DSC_8668.jpg 735 KB</td><td>Recompress to WebP/AVIF at display size</td></tr>
+        <tr><td>Image alt text &amp; loading</td><td>108 images: 0 missing the alt attribute, but 89 empty; 62 load on scroll; 40 give no width and height</td><td>Write descriptive alt text for the 89; add dimensions for the 40</td></tr>
+        <tr><td>Outside services &amp; errors</td><td>Only 2 outside hosts (fonts.googleapis.com 3 requests, img1.wsimg.com 2) — a real advantage; no script errors on either width; no sideways scrolling</td><td>Keep third-party bloat low</td></tr>
+        <tr><td>Visible content</td><td>1,241 words desktop / 1,232 phone; dedicated pages for events, weddings, stays, dining, Rio World, Rio Convention, Rio Fiesta and Rio Sky; case studies</td><td>Publish dated seasonal/shoulder-season offers and transparent capacity/lead-time detail</td></tr>
+        <tr><td>Conversion path</td><td>Swiftbook booking link, "BOOK NOW" and "BOOK YOUR STAY"; event/wedding labels "PLAN YOUR EVENT", "PLAN YOUR WEDDING", "REQUEST A PROPOSAL", "PLANNER INFORMATION"; reservations@resortrio.com; 4 phone links (08322267300, 08326658700, +919922996920, +919561999747); 2 WhatsApp links; 2 videos. No enquiry form on the rendered homepage (0 forms)</td><td>Add short qualification/enquiry forms on wedding and MICE pages; publish response times</td></tr>
+        <tr><td>Reviews</td><td>OTA pages were blocked or dynamic on 26 December; no reliable current score/count pair was captured</td><td>Establish a review baseline by segment (leisure vs event clients)</td></tr>
       </tbody>
     </table>
     <div class="card">
-      <h3>Content gaps</h3>
+      <h3>Content and journey gaps</h3>
       <ul class="rec-list">
-        <li>No blog or journal → no long-tail traffic capture ("things to do in Arpora", "North Goa weekend itinerary")</li>
-        <li>No wedding-specific landing page → misses high-intent destination wedding queries</li>
-        <li>No workation / long-stay page → misses remote-worker segment</li>
-        <li>Room pages lack detail: square footage, amenities, cancellation policy, best-rate guarantee</li>
+        <li>No dated, property-specific festive package was captured on 26 December; shoulder-season offers need an owner</li>
+        <li>No enquiry form on the rendered home page — corporate and wedding journeys rely on links, phone, WhatsApp and email until the proposal step</li>
+        <li>Capacity, floor-plan and RFP materials exist, but transparent response times and a downloadable RFP pack can shorten the sales cycle</li>
+        <li>No Hotel/Resort/Event schema, and 89 images without descriptive alt text</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2><span class="num">04</span>Conversion & UX Recommendations</h2>
+    <h2><span class="num">04</span>Conversion &amp; UX Recommendations</h2>
     <ul class="rec-list">
-      <li><strong>Above-the-fold booking CTA</strong> — the homepage hero should lead with dates + check availability, not just imagery.</li>
-      <li><strong>Sticky floating booking bar</strong> — persistent check-in/check-out/guests with direct link to the booking engine.</li>
-      <li><strong>Room comparison table</strong> — guests abandon when they can't quickly compare room types.</li>
-      <li><strong>Trust signals</strong> — guest reviews, cancellation policy, best-rate guarantee, payment security badges.</li>
-      <li><strong>WhatsApp quick inquiry</strong> — high-conversion channel for Indian travelers; pre-filled message with dates.</li>
+      <li><strong>Split hero paths</strong> — "Book a stay" and "Plan an event" side by side so both audiences find their route on the first screen.</li>
+      <li><strong>Short qualification forms</strong> — on wedding and MICE pages, with event type, dates, guest count and budget range.</li>
+      <li><strong>Transparent MICE pack</strong> — response times, capacity matrix, floor plans and downloadable RFP requirements.</li>
+      <li><strong>Sticky booking handoff</strong> — persistent check-in/check-out/guests leading to Swiftbook for leisure visitors.</li>
+      <li><strong>Room comparison</strong> — room categories side by side with size, view and inclusions.</li>
+      <li><strong>Trust &amp; proof</strong> — sector-specific case studies, cancellation policy and dated offers.</li>
     </ul>
   </section>
 
@@ -161,20 +178,39 @@
   </section>
 
   <section>
-    <h2><span class="num">06</span>Recommended Next Steps</h2>
-    <ol class="rec-list">
-      <li>Deploy this concept to the live domain (or as a landing-page A/B test).</li>
-      <li>Install Google Search Console + GA4; submit sitemap.</li>
-      <li>Publish 6–8 journal articles targeting Arpora/North Goa long-tail queries.</li>
-      <li>Build a dedicated destination-weddings landing page with enquiry form.</li>
-      <li>Add Hotel + Room + Offer schema to all accommodation pages.</li>
-      <li>Connect the reservation bar to the live booking engine.</li>
-      <li>Compress all hero imagery to WebP; preload LCP candidate.</li>
-    </ol>
+    <h2><span class="num">06</span>Three Comparable Hotels</h2>
+    <p>Chosen on 28 December 2026 for location and segment overlap. Named for context only; no competitor website was audited and no competitor metric is claimed.</p>
+    <table>
+      <thead><tr><th>Hotel</th><th>Where</th><th>Why it is comparable</th></tr></thead>
+      <tbody>
+        <tr><td>DoubleTree by Hilton Hotel Goa – Arpora–Baga</td><td>Arpora–Baga</td><td>Same Arpora/Baga catchment; upscale resort with leisure and event demand.</td></tr>
+        <tr><td>Radisson Resort Goa Baga</td><td>Baga</td><td>Nearby upscale North Goa resort competing for leisure and wedding stays.</td></tr>
+        <tr><td>Hard Rock Hotel Goa</td><td>Calangute</td><td>Large North Goa resort with events, music and leisure appeal.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>Recommended Next Steps, Scored</h2>
+    <p>Impact (1–5) is the expected effect on discovery, conversion or trust; effort (1–5) runs from today's content edit (1) to a vendor-led change (5). Score = Impact × (6 − Effort): 20–25 do first (30 days), 12–19 schedule (30–90 days), 11 or less later.</p>
+    <table>
+      <thead><tr><th>Action</th><th>Impact</th><th>Effort</th><th>Score</th></tr></thead>
+      <tbody>
+        <tr><td>Recompress the six largest images (0.7–1.3 MB each) and shrink the 14 MB homepage payload</td><td>5</td><td>2</td><td>20 — do first</td></tr>
+        <tr><td>Add Hotel/Resort, Event venue and Offer schema (only WebSite + Organization currently)</td><td>4</td><td>2</td><td>16 — schedule</td></tr>
+        <tr><td>Add short enquiry/qualification forms on wedding and MICE pages</td><td>4</td><td>2</td><td>16 — schedule</td></tr>
+        <tr><td>Publish transparent MICE response times, capacity matrix and downloadable RFP pack</td><td>4</td><td>2</td><td>16 — schedule</td></tr>
+        <tr><td>Separate leisure, weddings and MICE landing pages and CRM journeys</td><td>5</td><td>3</td><td>15 — schedule</td></tr>
+        <tr><td>Publish dated festive and shoulder-season offers</td><td>3</td><td>1</td><td>15 — schedule</td></tr>
+        <tr><td>Add descriptive alt text to the 89 of 108 images with an empty alt attribute</td><td>3</td><td>2</td><td>12 — schedule</td></tr>
+        <tr><td>Trim the 645 KB decoded HTML and audit inline markup/scripts</td><td>3</td><td>3</td><td>9 — later</td></tr>
+        <tr><td>Establish a review baseline and response protocol by segment</td><td>3</td><td>3</td><td>9 — later</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <div class="footer-note">
-    This is an independent editorial concept, not the official Resort Rio website. All photography and brand assets belong to Resort Rio. Prepared November 2026.
+    This is an independent design proposal, not the official Resort Rio website. All photography and brand assets belong to Resort Rio. Research 26 December 2026; speed and page checks measured 28 December 2026. Shared definitions and limits: docs/research/audit-methodology.md. Raw measurements: docs/research/site-audits-2026-12-28/official/resortrio.json and resortrio-mobile.json.
   </div>
 </div>
 
